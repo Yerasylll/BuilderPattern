@@ -3,16 +3,28 @@ package com.company;
 public class Main {
     public static void main(String[] args) {
 
-        LaptopBuilder builder = new ConcreteLaptopBuilder();
+        IComputerBuilder builder = new ConcreteLaptopBuilder();
         Director director = new Director();
-        Laptop laptop = director.defaultComputer(builder.setPrice(1000));
+        Laptop laptopMac = director.defaultComputer(builder.setPrice(999));
 
-        System.out.println(laptop);
+        System.out.println(laptopMac);
 
-        Laptop laptop2 = new ConcreteLaptopBuilder()
+        Laptop laptopDell = new ConcreteLaptopBuilder()
                             .setBrand("Dell")
                             .setOS("Linux")
                             .setCPU("Intel Core i9")
                             .build();
+
+        System.out.println(laptopDell);
+
+        Laptop laptopHP = new ConcreteLaptopBuilder(builder)
+                .setBrand("HP")
+                .setOS("Windows")
+                .setCPU("Intel Core i7")
+                .setPrice(790)
+                .setRAM(16)
+                .build();
+
+        System.out.println(laptopHP);
     }
 }

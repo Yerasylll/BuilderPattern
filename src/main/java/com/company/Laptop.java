@@ -1,6 +1,6 @@
 package com.company;
 
-public class Computer {
+public class Laptop {
     private String brand;
     private String OS;
     private String CPU;
@@ -8,7 +8,7 @@ public class Computer {
     private int storage;
     private int price;
 
-    public Computer(String brand, String OS, String CPU, int RAM, int storage, int price) {
+    public Laptop(String brand, String OS, String CPU, int RAM, int storage, int price) {
         this.brand = brand;
         this.OS = OS;
         this.CPU = CPU;
